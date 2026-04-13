@@ -1,0 +1,75 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+
+nav {
+    background-color: #ffffff;
+    padding: 20px;
+    border-bottom: 2px solid #333; 
+}
+
+nav img {
+    height: 60px; 
+    vertical-align: middle;
+}
+
+nav h1 {
+    display: inline;
+    margin-left: 15px;
+    vertical-align: middle;
+}
+
+.sok-boks {
+    margin: 40px 0;
+}
+
+input {
+    padding: 10px;
+    width: 200px;
+    border: 1px solid #ccc;
+}
+
+button {
+    padding: 10px 20px;
+    background-color: #4CAF50; 
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #45a049; 
+}
+
+#visning {
+    margin: 20px auto;
+    width: 300px; 
+    background-color: white;
+    border: 1px solid #ddd;
+    padding: 20px;
+}
+
+#visning img {
+    width: 100%; 
+    border-bottom: 1px solid #eee;
+    padding-bottom: 15px;
+    margin-bottom: 15px;
+}
+
+#visning h2 {
+    font-size: 24px;
+    margin: 0 0 10px 0;
+    color: #000;
+}
+
+#visning p {
+    text-align: left; 
+    margin: 5px 0;
+}
